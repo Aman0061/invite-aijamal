@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём Рождения — Приглашение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f7f1e8;
+    --paper-fiber:#efe6d8;
+    --burgundy:#7a1f34;
+    --rose:#e3a9b4;
+    --rose-deep:#cf8798;
+    --ink:#4a372f;
+    --gold:#c9a86a;
+    --white:#fffdf9;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:
+      radial-gradient(ellipse at 20% 10%, rgba(255,255,255,0.5), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, transparent 1px, transparent 3px),
+      var(--paper);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:24px 12px;
+    font-family:'Cormorant Garamond', serif;
+  }
+
+  .card{
+    position:relative;
+    width:100%;
+    max-width:520px;
+    min-height:900px;
+    background:var(--paper);
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(74,55,47,0.18);
+    border-radius:2px;
+  }
+
+  /* paper grain */
+  .card::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      radial-gradient(rgba(122,31,52,0.03) 1px, transparent 1px);
+    background-size:6px 6px;
+    pointer-events:none;
+  }
+
+  .bow{
+    position:absolute;
+    opacity:0.85;
+    pointer-events:none;
+  }
+
+  header{
+    position:relative;
+    padding:44px 32px 8px;
+    text-align:center;
+    z-index:2;
+  }
+
+  .eyebrow{
+    font-family:'Cormorant Garamond', serif;
+    font-style:italic;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    font-size:12px;
+    color:var(--rose-deep);
+    margin-bottom:6px;
+  }
+
+  .headline{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:52px;
+    color:var(--burgundy);
+    line-height:0.95;
+  }
+
+  .headline-script{
+    font-family:'Alex Brush', cursive;
+    font-size:64px;
+    color:var(--rose-deep);
+    margin-top:-10px;
+    display:block;
+  }
+
+  .photo-block{
+    position:relative;
+    z-index:2;
+    width:78%;
+    background:var(--white);
+    padding:14px 14px 34px;
+    box-shadow:0 14px 30px rgba(74,55,47,0.22);
+    border-radius:2px;
+  }
+
+  .photo-block img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+    background:#e8ddcd;
+  }
+
+  .photo-caption{
+    text-align:center;
+    font-family:'Alex Brush', cursive;
+    font-size:22px;
+    color:var(--ink);
+    margin-top:10px;
+  }
+
+  .photo-1{
+    margin:36px 0 0 24px;
+    transform:rotate(-4deg);
+  }
+
+  .photo-2{
+    margin:70px 0 0 auto;
+    margin-right:24px;
+    transform:rotate(3deg);
+  }
+
+  .details{
+    position:relative;
+    z-index:2;
+    margin:70px 32px 40px;
+    text-align:center;
+    padding-top:26px;
+    border-top:1px solid var(--gold);
+  }
+
+  .details .name{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-style:italic;
+    font-size:34px;
+    color:var(--burgundy);
+    margin-bottom:14px;
+  }
+
+  .details .invite-text{
+    font-size:19px;
+    color:var(--ink);
+    line-height:1.6;
+    margin-bottom:18px;
+  }
+
+  .event-info{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    font-size:18px;
+    color:var(--ink);
+    letter-spacing:0.02em;
+  }
+
+  .event-info b{
+    color:var(--burgundy);
+    font-weight:600;
+  }
+
+  .rsvp{
+    margin-top:22px;
+    font-style:italic;
+    font-size:16px;
+    color:var(--rose-deep);
+  }
+
+  @media (max-width:400px){
+    .headline{font-size:42px;}
+    .headline-script{font-size:52px;}
+    .photo-block img{height:220px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="card" id="invite-card">
+
+  <!-- decorative bows (scattered, watercolor-style ribbons) -->
+  <svg class="bow" style="top:18px; left:14px; width:46px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.75"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:36px; right:28px; width:34px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.6"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:170px; left:8px; width:30px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.55"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:330px; right:16px; width:40px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.7"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:470px; left:20px; width:36px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.6"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:610px; right:10px; width:34px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.6"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="top:760px; left:16px; width:30px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.55"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+  <svg class="bow" style="bottom:14px; right:26px; width:38px;" viewBox="0 0 60 40"><path d="M30 20 C20 4 2 4 4 20 C2 36 20 36 30 20 C40 36 58 36 56 20 C58 4 40 4 30 20 Z" fill="#e3a9b4" opacity="0.65"/><circle cx="30" cy="20" r="4" fill="#cf8798"/></svg>
+
+  <header>
+    <div class="eyebrow">Приглашаем на праздник</div>
+    <div class="headline">Happy</div>
+    <div class="headline-script">Birthday</div>
+  </header>
+
+  <div class="photo-block photo-1">
+    <img src="images/IMG_0972.PNG" alt="фото 1 — замените на своё фото">
+    <div class="photo-caption">тогда</div>
+  </div>
+
+  <div class="photo-block photo-2">
+    <img src="images/IMG_0970.PNG" alt="фото 2 — замените на своё фото">
+    <div class="photo-caption">сейчас</div>
+  </div>
+
+  <div class="details">
+    <div class="name">Имя именинницы</div>
+    <div class="invite-text">С огромной радостью приглашаем вас разделить этот особенный день, полный тепла, улыбок и любви.</div>
+    <div class="event-info">
+      <div><b>Дата:</b> __ ________ 2026</div>
+      <div><b>Время:</b> __:__</div>
+      <div><b>Место:</b> г. Бишкек, ______________</div>
+    </div>
+    <div class="rsvp">Будем рады видеть вас рядом ♡</div>
+  </div>
+
+</div>
+
+</body>
+</html>
